@@ -146,8 +146,8 @@ Open-source tools, security research and experiments across web development, Wor
 
 <div align="center">
 
-<img height="170" src="https://github-readme-stats-plum-five-85.vercel.app/api?username=madzahid&show_icons=true&hide_border=true&count_private=true&include_all_commits=true&title_color=F97316&icon_color=F97316&text_color=C9D1D9&bg_color=0D1117" alt="GitHub stats" />
-<img height="170" src="https://github-readme-stats-plum-five-85.vercel.app/api/top-langs/?username=madzahid&layout=compact&hide_border=true&langs_count=8&title_color=F97316&text_color=C9D1D9&bg_color=0D1117" alt="Top languages" />
+<img height="170" src="./stats/overview.svg" alt="GitHub stats" />
+<img height="170" src="./stats/languages.svg" alt="Top languages" />
 
 </div>
 
