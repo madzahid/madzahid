@@ -87,6 +87,17 @@ A free, public index of the CVE history and a transparent risk score for **7,980
 </td>
 <td width="50%" valign="top">
 
+### 🔍 WP Backdoor Hunter
+A read-only Bash scanner for hacked WordPress sites. It checks **files and the database** for webshells, rogue admins and other signs I look for first, and never changes anything. Free and open source.
+
+<a href="https://xuro.net/blog/wp-backdoor-hunter-find-wordpress-backdoors-files-database/"><img src="https://img.shields.io/badge/Read-xuro.net-F97316?style=flat&logo=astro&logoColor=white" alt="Write-up" /></a>
+<a href="https://github.com/madzahid/wp-backdoor-hunter"><img src="https://img.shields.io/badge/Repo-wp--backdoor--hunter-4EAA25?style=flat&logo=gnubash&logoColor=white" alt="Repo" /></a>
+
+</td>
+</tr>
+<tr>
+<td width="50%" valign="top">
+
 ### 🤖 Xuro Auto-Blogger
 A fully autonomous **AI Newsroom** for WordPress — sources, drafts, and publishes on its own. Free and open source.
 
@@ -95,8 +106,6 @@ A fully autonomous **AI Newsroom** for WordPress — sources, drafts, and publis
 </a>
 
 </td>
-</tr>
-<tr>
 <td width="50%" valign="top">
 
 ### 📣 Xuro Agency Automator
@@ -107,6 +116,8 @@ AI lead generation and multi-channel outreach across email, iMessage and WhatsAp
 </a>
 
 </td>
+</tr>
+<tr>
 <td width="50%" valign="top">
 
 ### 🎨 Lumio
@@ -117,8 +128,6 @@ A clean, minimal, SEO-optimised WordPress theme — performance-first, no bloat.
 </a>
 
 </td>
-</tr>
-<tr>
 <td width="50%" valign="top">
 
 ### 📖 Sabaq — Quran for Hifz
@@ -128,7 +137,9 @@ A Quran reader built for memorization: a 16-line Indo-Pak Mushaf with colour-cod
 <a href="https://github.com/madzahid/sabaq"><img src="https://img.shields.io/badge/Repo-sabaq-3178C6?style=flat&logo=typescript&logoColor=white" alt="Repo" /></a>
 
 </td>
-<td width="50%" valign="top">
+</tr>
+<tr>
+<td colspan="2" valign="top">
 
 ### ➕ More on GitHub
 Open-source tools, security research and experiments across web development, WordPress and AI automation.
