@@ -2,21 +2,21 @@
   <rect x="0.5" y="0.5" rx="4.5" width="349" height="189" fill="#0D1117"/>
   <text x="25" y="35" fill="#F97316" font-size="18" font-weight="600" font-family="'Segoe UI', Ubuntu, 'Helvetica Neue', Sans-Serif">Most Used Languages</text>
   <clipPath id="bar"><rect x="25" y="0" width="300" height="8" rx="5"/></clipPath>
-  <g transform="translate(0,52)"><g clip-path="url(#bar)"><rect x="25.00" y="0" width="137.27" height="8" fill="#3572A5"/><rect x="162.27" y="0" width="41.05" height="8" fill="#e34c26"/><rect x="203.33" y="0" width="39.34" height="8" fill="#4F5D95"/><rect x="242.67" y="0" width="32.20" height="8" fill="#3178c6"/><rect x="274.87" y="0" width="29.94" height="8" fill="#563d7c"/><rect x="304.81" y="0" width="17.30" height="8" fill="#f1e05a"/><rect x="322.11" y="0" width="2.34" height="8" fill="#89e051"/><rect x="324.45" y="0" width="0.55" height="8" fill="#384d54"/></g></g>
+  <g transform="translate(0,52)"><g clip-path="url(#bar)"><rect x="25.00" y="0" width="128.20" height="8" fill="#3572A5"/><rect x="153.20" y="0" width="38.34" height="8" fill="#e34c26"/><rect x="191.54" y="0" width="36.74" height="8" fill="#4F5D95"/><rect x="228.27" y="0" width="30.07" height="8" fill="#3178c6"/><rect x="258.34" y="0" width="27.96" height="8" fill="#563d7c"/><rect x="286.30" y="0" width="22.03" height="8" fill="#89e051"/><rect x="308.33" y="0" width="16.16" height="8" fill="#f1e05a"/><rect x="324.49" y="0" width="0.51" height="8" fill="#384d54"/></g></g>
   <circle cx="30" cy="81" r="5" fill="#3572A5"/>
-  <text x="40" y="85" fill="#C9D1D9" font-size="11" font-weight="400" font-family="'Segoe UI', Ubuntu, 'Helvetica Neue', Sans-Serif">Python 45.76%</text>
+  <text x="40" y="85" fill="#C9D1D9" font-size="11" font-weight="400" font-family="'Segoe UI', Ubuntu, 'Helvetica Neue', Sans-Serif">Python 42.73%</text>
   <circle cx="180" cy="81" r="5" fill="#e34c26"/>
-  <text x="190" y="85" fill="#C9D1D9" font-size="11" font-weight="400" font-family="'Segoe UI', Ubuntu, 'Helvetica Neue', Sans-Serif">HTML 13.68%</text>
+  <text x="190" y="85" fill="#C9D1D9" font-size="11" font-weight="400" font-family="'Segoe UI', Ubuntu, 'Helvetica Neue', Sans-Serif">HTML 12.78%</text>
   <circle cx="30" cy="106" r="5" fill="#4F5D95"/>
-  <text x="40" y="110" fill="#C9D1D9" font-size="11" font-weight="400" font-family="'Segoe UI', Ubuntu, 'Helvetica Neue', Sans-Serif">PHP 13.11%</text>
+  <text x="40" y="110" fill="#C9D1D9" font-size="11" font-weight="400" font-family="'Segoe UI', Ubuntu, 'Helvetica Neue', Sans-Serif">PHP 12.25%</text>
   <circle cx="180" cy="106" r="5" fill="#3178c6"/>
-  <text x="190" y="110" fill="#C9D1D9" font-size="11" font-weight="400" font-family="'Segoe UI', Ubuntu, 'Helvetica Neue', Sans-Serif">TypeScript 10.73%</text>
+  <text x="190" y="110" fill="#C9D1D9" font-size="11" font-weight="400" font-family="'Segoe UI', Ubuntu, 'Helvetica Neue', Sans-Serif">TypeScript 10.02%</text>
   <circle cx="30" cy="131" r="5" fill="#563d7c"/>
-  <text x="40" y="135" fill="#C9D1D9" font-size="11" font-weight="400" font-family="'Segoe UI', Ubuntu, 'Helvetica Neue', Sans-Serif">CSS 9.98%</text>
-  <circle cx="180" cy="131" r="5" fill="#f1e05a"/>
-  <text x="190" y="135" fill="#C9D1D9" font-size="11" font-weight="400" font-family="'Segoe UI', Ubuntu, 'Helvetica Neue', Sans-Serif">JavaScript 5.77%</text>
-  <circle cx="30" cy="156" r="5" fill="#89e051"/>
-  <text x="40" y="160" fill="#C9D1D9" font-size="11" font-weight="400" font-family="'Segoe UI', Ubuntu, 'Helvetica Neue', Sans-Serif">Shell 0.78%</text>
+  <text x="40" y="135" fill="#C9D1D9" font-size="11" font-weight="400" font-family="'Segoe UI', Ubuntu, 'Helvetica Neue', Sans-Serif">CSS 9.32%</text>
+  <circle cx="180" cy="131" r="5" fill="#89e051"/>
+  <text x="190" y="135" fill="#C9D1D9" font-size="11" font-weight="400" font-family="'Segoe UI', Ubuntu, 'Helvetica Neue', Sans-Serif">Shell 7.34%</text>
+  <circle cx="30" cy="156" r="5" fill="#f1e05a"/>
+  <text x="40" y="160" fill="#C9D1D9" font-size="11" font-weight="400" font-family="'Segoe UI', Ubuntu, 'Helvetica Neue', Sans-Serif">JavaScript 5.39%</text>
   <circle cx="180" cy="156" r="5" fill="#384d54"/>
-  <text x="190" y="160" fill="#C9D1D9" font-size="11" font-weight="400" font-family="'Segoe UI', Ubuntu, 'Helvetica Neue', Sans-Serif">Dockerfile 0.18%</text>
+  <text x="190" y="160" fill="#C9D1D9" font-size="11" font-weight="400" font-family="'Segoe UI', Ubuntu, 'Helvetica Neue', Sans-Serif">Dockerfile 0.17%</text>
 </svg>
